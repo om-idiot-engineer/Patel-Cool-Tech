@@ -8,7 +8,7 @@ const siteLogoUrl = settings?.logo_url || '';
 ---
 
 <!doctype html>
-<html lang="en" class="h-full bg-slate-950 text-slate-100">
+<html lang="en" class="h-full bg-slate-50 text-slate-900">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -67,24 +67,24 @@ const siteLogoUrl = settings?.logo_url || '';
       })();
     </script>
   </head>
-  <body class="flex flex-col min-h-full items-center justify-center p-4 sm:p-6 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 font-sans">
+  <body class="flex flex-col min-h-full items-center justify-center p-4 sm:p-6 bg-gradient-to-b from-slate-50 via-sky-50/40 to-slate-100 font-sans">
     <!-- Ambient glow -->
     <div class="absolute w-96 h-96 bg-brand-ice/10 rounded-full blur-3xl pointer-events-none -z-0"></div>
 
-    <div class="relative z-10 w-full max-w-md bg-slate-900/90 backdrop-blur-xl border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+    <div class="relative z-10 w-full max-w-md bg-white/95 backdrop-blur-xl border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/70">
       <!-- Header -->
       <div class="text-center mb-6">
         <div class="flex justify-center mb-4">
-          <BrandLogo variant="light" size="md" customLogoUrl={settings?.logo_url} />
+          <BrandLogo variant="dark" size="md" customLogoUrl={settings?.logo_url} />
         </div>
-        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-ice/15 border border-brand-ice/30 text-[11px] font-bold text-brand-ice uppercase tracking-wider mb-2">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-[11px] font-bold text-brand-ice uppercase tracking-wider mb-2">
           <svg class="w-3.5 h-3.5 text-brand-ice" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
           </svg>
           Restricted Owner Access
         </div>
-        <h1 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">Owner Portal Login</h1>
-        <p class="text-xs sm:text-sm text-slate-400 mt-1">
+        <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">Owner Portal Login</h1>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">
           Authorized access only for managing work portfolio, media, and site settings.
         </p>
       </div>
@@ -92,24 +92,24 @@ const siteLogoUrl = settings?.logo_url || '';
 
 
       <!-- Security Notice Banner (when redirecting from protected route) -->
-      <div id="login-notice" class="hidden mb-4 p-3.5 rounded-xl bg-amber-950/60 border border-amber-800/80 text-amber-200 text-xs flex items-start gap-2.5">
-        <svg class="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <div id="login-notice" class="hidden mb-4 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs flex items-start gap-2.5">
+        <svg class="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
         </svg>
         <span id="login-notice-msg">Please enter your owner credentials to open the dashboard.</span>
       </div>
 
       <!-- Success / Logout Banner -->
-      <div id="login-success" class="hidden mb-4 p-3.5 rounded-xl bg-emerald-950/60 border border-emerald-800/80 text-emerald-200 text-xs flex items-center gap-2">
-        <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <div id="login-success" class="hidden mb-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
+        <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
         </svg>
         <span id="login-success-msg">You have been logged out safely. Please enter password to log in again.</span>
       </div>
 
       <!-- Error / Alert Banner -->
-      <div id="login-error" class="hidden mb-4 p-3.5 rounded-xl bg-rose-950/60 border border-rose-800/80 text-rose-200 text-xs flex items-start gap-2.5">
-        <svg class="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <div id="login-error" class="hidden mb-4 p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs flex items-start gap-2.5">
+        <svg class="w-4 h-4 text-rose-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
         <span id="login-error-msg">Invalid email or password. Please check your credentials.</span>
@@ -118,7 +118,7 @@ const siteLogoUrl = settings?.logo_url || '';
       <!-- Secure Login Form -->
       <form id="admin-login-form" class="space-y-4">
         <div>
-          <label for="admin-email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+          <label for="admin-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
             Owner Email
           </label>
           <input
@@ -128,19 +128,19 @@ const siteLogoUrl = settings?.logo_url || '';
             autocomplete="username"
             value={OWNER_EMAIL}
             placeholder={OWNER_EMAIL}
-            class="w-full px-4 py-3 bg-slate-950 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-ice focus:ring-1 focus:ring-brand-ice transition-colors text-base sm:text-sm min-h-[48px]"
+            class="w-full px-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-brand-ice focus:ring-1 focus:ring-brand-ice transition-colors text-base sm:text-sm min-h-[48px]"
           />
         </div>
 
         <div>
           <div class="flex items-center justify-between mb-1.5">
-            <label for="admin-password" class="block text-xs font-bold uppercase tracking-wider text-slate-300">
+            <label for="admin-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
               Password
             </label>
             <button
               type="button"
               id="toggle-password-btn"
-              class="text-[11px] text-brand-ice hover:text-brand-ice-light font-medium transition-colors"
+              class="text-[11px] text-brand-ice hover:text-brand-ice-hover font-medium transition-colors"
             >
               Show Password
             </button>
@@ -152,12 +152,12 @@ const siteLogoUrl = settings?.logo_url || '';
               required
               autocomplete="current-password"
               placeholder="••••••••••••"
-              class="w-full px-4 py-3 pr-11 bg-slate-950 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-ice focus:ring-1 focus:ring-brand-ice transition-colors text-base sm:text-sm min-h-[48px]"
+              class="w-full px-4 py-3 pr-11 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-brand-ice focus:ring-1 focus:ring-brand-ice transition-colors text-base sm:text-sm min-h-[48px]"
             />
             <button
               type="button"
               id="toggle-password-icon-btn"
-              class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white p-1"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1"
               aria-label="Toggle password visibility"
             >
               <svg id="eye-icon-show" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -186,7 +186,7 @@ const siteLogoUrl = settings?.logo_url || '';
 
       <!-- Bottom return link -->
       <div class="mt-6 text-center">
-        <a href="/" class="text-xs text-slate-500 hover:text-slate-300 transition-colors inline-flex items-center gap-1">
+        <a href="/" class="text-xs text-slate-500 hover:text-slate-800 transition-colors inline-flex items-center gap-1">
           <span>&larr;</span>
           <span>Return to public website</span>
         </a>

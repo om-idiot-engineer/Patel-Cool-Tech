@@ -1,7 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 import type { WorkItemDB, SiteSettingsDB, SiteMediaDB } from '../types/database';
-import { workItems as fallbackWorkItems } from '../data/work';
-import { business } from '../data/business';
+import { defaultFallbackWork, defaultSiteSettings } from '../data/defaults';
 
 // Environment variables
 const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL || '';
