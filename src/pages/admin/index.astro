@@ -18,8 +18,8 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
         Owner Control Center
       </span>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Patel Cool Tech Management</h1>
-      <p class="text-xs sm:text-sm text-slate-500 mt-1">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 leading-tight">Patel Cool Tech Management</h1>
+      <p class="text-sm text-slate-500 mt-1.5 leading-relaxed">
         Update work portfolio, photos, videos, service details, and website branding.
       </p>
     </div>
@@ -27,70 +27,70 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
     <!-- Quick Action: Add Work -->
     <a
       href="/admin/work/"
-      class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-ice hover:bg-brand-ice-hover text-white font-bold text-sm shadow-md transition-all active:scale-[0.98] min-h-[48px] w-full sm:w-auto flex-shrink-0 cursor-pointer"
+      class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-brand-ice hover:bg-brand-ice-hover text-white font-bold text-base sm:text-sm shadow-lg shadow-brand-ice/20 transition-all active:scale-[0.98] min-h-[52px] w-full sm:w-auto flex-shrink-0 cursor-pointer"
     >
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" />
       </svg>
-      <span>+ Add New Work</span>
+      <span>Add New Work</span>
     </a>
   </div>
 
   <!-- Metric Badges (Mobile Optimized 2x2 Grid) -->
-  <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 my-6 sm:my-8">
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6 my-6 sm:my-8">
     <!-- Published Projects -->
     <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-soft flex flex-col justify-between">
       <div class="flex items-center justify-between">
-        <span class="text-[11px] sm:text-xs font-bold uppercase text-slate-500">Published</span>
-        <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+        <span class="text-xs font-bold uppercase text-slate-500 tracking-wide">Published</span>
+        <div class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
           </svg>
         </div>
       </div>
       <div class="mt-3">
-        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900" id="stat-published">{totalPublished}</div>
-        <div class="text-[11px] text-emerald-600 font-semibold mt-0.5">Active online</div>
+        <div class="text-3xl font-extrabold text-slate-900" id="stat-published">{totalPublished}</div>
+        <div class="text-xs text-emerald-600 font-semibold mt-1">Active online</div>
       </div>
     </div>
 
     <!-- Work Photos -->
     <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-soft flex flex-col justify-between">
       <div class="flex items-center justify-between">
-        <span class="text-[11px] sm:text-xs font-bold uppercase text-slate-500">Photos</span>
-        <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-sky-50 text-brand-ice flex items-center justify-center">
+        <span class="text-xs font-bold uppercase text-slate-500 tracking-wide">Photos</span>
+        <div class="w-8 h-8 rounded-xl bg-sky-50 text-brand-ice flex items-center justify-center">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
         </div>
       </div>
       <div class="mt-3">
-        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900" id="stat-photos">{totalPhotos}</div>
-        <div class="text-[11px] text-brand-ice font-semibold mt-0.5">Field captures</div>
+        <div class="text-3xl font-extrabold text-slate-900" id="stat-photos">{totalPhotos}</div>
+        <div class="text-xs text-brand-ice font-semibold mt-1">Field captures</div>
       </div>
     </div>
 
     <!-- Work Videos -->
     <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-soft flex flex-col justify-between">
       <div class="flex items-center justify-between">
-        <span class="text-[11px] sm:text-xs font-bold uppercase text-slate-500">Videos</span>
-        <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
+        <span class="text-xs font-bold uppercase text-slate-500 tracking-wide">Videos</span>
+        <div class="w-8 h-8 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
           </svg>
         </div>
       </div>
       <div class="mt-3">
-        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900" id="stat-videos">{totalVideos}</div>
-        <div class="text-[11px] text-purple-600 font-semibold mt-0.5">Video clips</div>
+        <div class="text-3xl font-extrabold text-slate-900" id="stat-videos">{totalVideos}</div>
+        <div class="text-xs text-purple-600 font-semibold mt-1">Video clips</div>
       </div>
     </div>
 
     <!-- Service Coverage -->
     <div class="p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 shadow-soft flex flex-col justify-between">
       <div class="flex items-center justify-between">
-        <span class="text-[11px] sm:text-xs font-bold uppercase text-slate-500">Coverage</span>
-        <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center">
+        <span class="text-xs font-bold uppercase text-slate-500 tracking-wide">Coverage</span>
+        <div class="w-8 h-8 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -98,27 +98,27 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
         </div>
       </div>
       <div class="mt-3">
-        <div class="text-xl sm:text-3xl font-extrabold text-slate-900">3 Hubs</div>
-        <div class="text-[11px] text-slate-500 font-semibold mt-0.5 truncate">Indore, Rau, Pithampur</div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900">3 Hubs</div>
+        <div class="text-xs text-slate-500 font-semibold mt-1 truncate">Indore, Rau, Pithampur</div>
       </div>
     </div>
   </div>
 
   <!-- Quick Action Navigation Tiles (Mobile Tap Cards) -->
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-8 sm:mb-10">
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 mb-8 sm:mb-10">
     <a
       href="/admin/work/"
-      class="p-4 sm:p-5 rounded-2xl bg-white hover:bg-slate-50 active:bg-slate-100 border border-slate-200 hover:border-brand-ice/50 shadow-soft transition-all flex items-center justify-between group active:scale-[0.99]"
+      class="p-4 sm:p-5 rounded-2xl bg-white hover:bg-slate-50 active:bg-slate-100 border border-slate-200 hover:border-brand-ice/50 shadow-soft transition-all flex items-center justify-between group active:scale-[0.99] min-h-[80px]"
     >
-      <div class="flex items-center gap-3.5">
-        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-sky-50 text-brand-ice flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-2xl bg-sky-50 text-brand-ice flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
           </svg>
         </div>
         <div>
-          <h2 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-brand-ice transition-colors">Manage Work Items &amp; Photos</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Upload photos/videos, add projects &amp; manage live showcase</p>
+          <h2 class="text-base font-bold text-slate-900 group-hover:text-brand-ice transition-colors">Manage Work Items &amp; Photos</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5 leading-snug">Upload photos/videos, add projects &amp; manage live showcase</p>
         </div>
       </div>
       <svg class="w-5 h-5 text-slate-400 group-hover:text-brand-ice flex-shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -128,18 +128,18 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
 
     <a
       href="/admin/settings/"
-      class="p-4 sm:p-5 rounded-2xl bg-white hover:bg-slate-50 active:bg-slate-100 border border-slate-200 hover:border-emerald-300 shadow-soft transition-all flex items-center justify-between group active:scale-[0.99]"
+      class="p-4 sm:p-5 rounded-2xl bg-white hover:bg-slate-50 active:bg-slate-100 border border-slate-200 hover:border-emerald-300 shadow-soft transition-all flex items-center justify-between group active:scale-[0.99] min-h-[80px]"
     >
-      <div class="flex items-center gap-3.5">
-        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
           </svg>
         </div>
         <div>
-          <h2 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">Website Settings</h2>
-          <p class="text-xs text-slate-500 mt-0.5">Phone numbers, WhatsApp, Hero, Logo</p>
+          <h2 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">Website Settings</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5 leading-snug">Phone numbers, WhatsApp, Hero, Logo</p>
         </div>
       </div>
       <svg class="w-5 h-5 text-slate-400 group-hover:text-emerald-700 flex-shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -150,12 +150,12 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
 
   <!-- Latest Portfolio Items -->
   <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-soft">
-    <div class="p-4 sm:p-6 border-b border-slate-200 flex items-center justify-between">
+    <div class="p-4 sm:p-6 border-b border-slate-200 flex items-center justify-between gap-3">
       <div>
-        <h2 class="text-base sm:text-lg font-bold text-slate-900">Latest Portfolio Items</h2>
-        <p class="text-xs text-slate-500 mt-0.5">Projects currently displayed on the customer website</p>
+        <h2 class="text-lg font-bold text-slate-900">Latest Portfolio Items</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Projects currently displayed on the customer website</p>
       </div>
-      <a href="/admin/work/" class="text-xs font-bold text-brand-ice hover:underline flex items-center gap-1">
+      <a href="/admin/work/" class="text-xs sm:text-sm font-bold text-brand-ice hover:underline flex items-center gap-1 flex-shrink-0 py-2">
         <span>View All</span>
         <span>&rarr;</span>
       </a>
@@ -169,12 +169,12 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
           const videoSrc = item.video_url || (isVideo ? item.image_url : '');
           const thumbSrc = getSafeThumbnailUrl(item.thumbnail_url, item.image_url);
           return (
-            <div class="p-3.5 flex items-center gap-3">
+            <div class="p-4 flex items-center gap-3.5">
               {thumbSrc ? (
                 <img
                   src={thumbSrc}
                   alt={item.title}
-                  class="w-16 h-16 object-cover rounded-xl border border-slate-200 bg-slate-100 flex-shrink-0"
+                  class="w-18 h-18 object-cover rounded-xl border border-slate-200 bg-slate-100 flex-shrink-0"
                   loading="lazy"
                 />
               ) : (
@@ -183,16 +183,16 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
                   muted
                   playsinline
                   preload="metadata"
-                  class="w-16 h-16 object-cover rounded-xl border border-slate-200 bg-slate-100 flex-shrink-0 pointer-events-none"
+                  class="w-18 h-18 object-cover rounded-xl border border-slate-200 bg-slate-100 flex-shrink-0 pointer-events-none"
                 ></video>
               )}
               <div class="flex-grow min-w-0">
-                <div class="font-bold text-sm text-slate-900 truncate">{item.title}</div>
-                <div class="flex items-center gap-2 mt-1">
-                  <span class="text-[11px] font-semibold text-brand-ice bg-sky-50 px-2 py-0.5 rounded">
+                <div class="font-bold text-sm text-slate-900 line-clamp-2 leading-snug">{item.title}</div>
+                <div class="flex flex-wrap items-center gap-2 mt-1.5">
+                  <span class="text-xs font-semibold text-brand-ice bg-sky-50 px-2 py-0.5 rounded-md">
                     {item.category}
                   </span>
-                  <span class="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-600">
+                  <span class="inline-flex items-center gap-1 text-xs font-semibold text-emerald-600">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                     Live
                   </span>
@@ -200,7 +200,7 @@ const totalVideos = displayItems.filter(i => i.media_type === 'video').length;
               </div>
               <a
                 href="/admin/work/"
-                class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 flex-shrink-0 min-h-[38px] flex items-center"
+                class="px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 flex-shrink-0 min-h-[44px] flex items-center"
               >
                 Edit
               </a>
